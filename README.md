@@ -32,14 +32,6 @@ One fold is active at a time. Replacing it restores the original layout before m
 
 Fold Rimefell onto Saffron to make a river. Walk the ridge or take the Paper Ship down its southern channel. For Ashspire, look for a cave in the atlas preview. Explore the center of a cave fold to emerge on the other slope and collect a one-time cache for that pair.
 
-## Crease journal
-
-Press **J** for the crease journal. It logs every fold and unfold with the
-regions involved, flags thaw pairings such as Rimefell beside Saffron, and
-keeps running totals of folds, unfolds, thaws and planned crossings, so a
-route across the sheet can be planned from what already worked. The journal
-only reads the live world; it never changes game state.
-
 ## Endings
 
 - **Gentle Continent** joins the page edges when you bind with a fold active.
