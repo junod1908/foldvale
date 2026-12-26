@@ -1,6 +1,6 @@
-// FOLDVALE is an open-world folded planet: fold one region beside another,
-// walk across the crease, and watch routes, weather and prices change.
-// This entrypoint hands the judges the playable game/ build, its screenshots/, and the written dossier.
+// FOLDVALE: a folded planet you reshape by hand, crease by crease.
+// Cross a fresh crease and a distant valley becomes your next-door neighbour.
+// Explore 12 regions, 96 landmarks and 288 tasks across its folded surface.
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
